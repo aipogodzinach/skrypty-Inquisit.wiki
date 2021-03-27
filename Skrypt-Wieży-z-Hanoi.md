@@ -1,0 +1,5 @@
+Millisecond Software © Script for Tower of Hanoi | Skrypt Wieży z Hanoi pod licencją Millisecond Software <br>Copyright © Millisecond Software<br>Adaptacja i modyfikacja skryptu: Wojciech Oronowicz-Jaśkowiak</big><font face="Arial"><br><br>Interpretacja wyników niniejszego narzędzia może być dokonana przez dyplomowanego psychologa oraz wyłącznie w zakresie wyznaczonym przez standaryzowane wyniki badań.<br><br>Podstawa opracowania oryginalnego skryptu:<br><i>Mueller, S. T. (2011). The PEBL Tower of Hanoi Problem. Computer software retrieved from http://pebl.sf.net.</i> 
+<br><br>Praca naukowa finansowana ze środków budżetowych na naukę w latach 2017-2021,
+jako projekt badawczy w ramach programu <i>Diamentowy Grant</i>: "Wybrane charakterystyki osobowościowe, psychospołeczne oraz poznawcze różnicujące
+osoby wykazujące zaburzenia parafiliczne od parafilii" (DI/16/003046).
+<br>Kierownik projektu: Wojciech Oronowicz-Jaśkowiak. Opiekun naukowy projektu: Michał Lew-Starowicz.
