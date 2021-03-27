@@ -1,0 +1,5 @@
+Millisecond Software © Script for WCST | Skrypt WCST pod licencją Millisecond Software <br>Copyright © Millisecond Software<br>Autor oryginalnego skryptu: Katja Borchert<br>Adaptacja i modyfikacja skryptu: Wojciech Oronowicz-Jaśkowiak</big><font face="Arial"><br><br>Interpretacja wyników niniejszego narzędzia może być dokonana przez dyplomowanego psychologa oraz wyłącznie w zakresie wyznaczonym przez standaryzowane wyniki badań.<br><br>Podstawa opracowania oryginalnego skryptu:<br><i>Grant, D.A. & Berg. E.A. (1948). A behavioral analysis of degree of reinforcement and ease of shifting to new responses in a Weigl-type card sorting problem. Journal of Experimental Psychology, 38, 404-411.</i> 
+<br><br>Praca naukowa finansowana ze środków budżetowych na naukę w latach 2017-2021,
+jako projekt badawczy w ramach programu <i>Diamentowy Grant</i>: "Wybrane charakterystyki osobowościowe, psychospołeczne oraz poznawcze różnicujące
+osoby wykazujące zaburzenia parafiliczne od parafilii" (DI/16/003046).
+<br>Kierownik projektu: Wojciech Oronowicz-Jaśkowiak. Opiekun naukowy projektu: Michał Lew-Starowicz.
